@@ -14,7 +14,7 @@ __________________________________________
 
 __________________________________________
 # **2. Roles**
-![](https://github.com/HanseopShin/Mobile-Programming-Term-Project/blob/master/20180323_151601.png)
+![](https://github.com/HanseopShin/Mobile-Programming-Term-Project/blob/master/role.png)
 ____________________________________________
 # **3. Timeline**
 ____________________________________________
