@@ -1,9 +1,9 @@
 # **1. Idea Motivation & Key feature**
-## **1-1 Idea Motivation**
+## **1-1. Idea Motivation**
 
 __________________________________________
 
-## **1-2 Key feature**
+## **1-2. Key feature**
 ### 1) 나의 냉장고(재료 체크,검색)
 
 ### 2) 레시피 데이터베이스 구축
