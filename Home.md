@@ -1,4 +1,4 @@
-# **1. Idea Motivation & Key feature**
+# 1. Idea Motivation & Key feature
 ## **1-1. Idea Motivation**
 
 __________________________________________
