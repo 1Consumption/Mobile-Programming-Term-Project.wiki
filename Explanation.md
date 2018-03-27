@@ -8,16 +8,16 @@ __________________________________________
 
 
  
-*   Ingredient check list (Checking & searching).
+*   ### Ingredient check list (Checking & searching).
 
 
 
-*   Build a recipe database. 
+*  ###  Build a recipe database. 
 
 
 
-*   Recipe function + additional system   
-   ex) Timer.
+*   ### Recipe function + additional system   
+      ### ex) Timer
 ###
 __________________________________________
 # 2. Roles
