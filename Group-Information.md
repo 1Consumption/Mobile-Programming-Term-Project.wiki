@@ -1,6 +1,6 @@
 # Team member
 -----------------------
-### kin ha yeon
+### kin Ha Yeon
 
     e-mail :  
 
@@ -9,7 +9,7 @@
    
 
 
-### Shin han seop
+### Shin Han Seop
 
     e-mail : 
  
