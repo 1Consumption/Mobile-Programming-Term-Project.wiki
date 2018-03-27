@@ -1,6 +1,6 @@
  # 1. Idea Motivation & Key feature
 ## 1-1. Idea Motivation
-###  For alone!        For health!         For save money!
+###  For those who lives alone!        For health!         For saving money!
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmJyG8yjrmjBVOTjOVVNqJUSCG3DfYDtzgVRDde5UItuD-gd2Wng)
 __________________________________________
 
@@ -8,16 +8,16 @@ __________________________________________
 
 
  
-*   ### Ingredient check list (Checking & searching).
+*   ### Ingredients check list (Checking & searching).
 
 
 
-*  ###  Build a recipe database. 
+*  ###  Build a recipe & menu option database. 
 
 
 
-*   ### Recipe function + additional system   
-      ### ex) Timer
+*   ### Recipe show up & additional function 
+      ### ex) Timer, memo ... 
 ###
 __________________________________________
 # 2. Roles
@@ -27,14 +27,16 @@ ____________________________________________
 
 
    * Recipe and ingredient list:
-     - Use the database to save the information
+     - Use the database to store and manage information efficiently
      - If we have essential ingredients, then we can cook even if we don't have all the ingredients
 
-   * UI
-     -  Create our character
+   * UI & design
+     -  Create our character and overall system design
    
    * Additional function
      - Set a timer for recipe
+     - Memo function
 ____________________________________________
 # 4. Timeline
+
 ----------------------------------
