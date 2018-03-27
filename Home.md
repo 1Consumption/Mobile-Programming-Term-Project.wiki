@@ -1,16 +1,19 @@
  # 1. Idea Motivation & Key feature
-## **1-1. Idea Motivation**
+## 1-1. Idea Motivation
 ###  For alone!        For health!         For survival!
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmJyG8yjrmjBVOTjOVVNqJUSCG3DfYDtzgVRDde5UItuD-gd2Wng)
 __________________________________________
 
 ## 1-2. Key feature
 
+
  
 *   Ingredient check list (Checking & searching).
 
 
+
 *   Build a recipe database. 
+
 
 
 *   Recipe function + additional system   
