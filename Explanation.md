@@ -24,6 +24,11 @@ __________________________________________
 ![](https://github.com/HanseopShin/Mobile-Programming-Term-Project/blob/master/role.png)
 ____________________________________________
 # 3. Technology
+
+
+   * Recipe and ingredient list:
+     - Use the database to save the information
+     - If we have essential ingredients, then we can cook even if we don't have all the ingredients 
 ____________________________________________
 # 4. Timeline
 ----------------------------------
