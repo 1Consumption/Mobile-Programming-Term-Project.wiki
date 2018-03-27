@@ -5,9 +5,9 @@
 __________________________________________
 
 ## 1-2. Key feature
-*      Ingredient check list (Checking & searching).
-*      Build a recipe database.
-*      Recipe function + additional system   ex) Timer….
+***      Ingredient check list (Checking & searching).**
+***      Build a recipe database.**
+***      Recipe function + additional system   ex) Timer….**
 
 __________________________________________
 # 2. Roles
