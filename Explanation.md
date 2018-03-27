@@ -21,7 +21,7 @@ __________________________________________
 ###
 __________________________________________
 # 2. Roles
-![](https://github.com/HanseopShin/Mobile-Programming-Term-Project/blob/master/role.png)
+![](https://github.com/HanseopShin/Mobile-Programming-Term-Project/blob/master/role_1.png)
 ____________________________________________
 # 3. Technology
 
