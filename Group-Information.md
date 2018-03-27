@@ -1,11 +1,11 @@
 # Team member
 -----------------------
-### kim Ha Yeon
+### Kim Ha Yeon
 
-    e-mail :  
+    e-mail :  khayeon0824@gmail.com
 
 
-    Student number:
+    Student number: 201533639
    
 
 
