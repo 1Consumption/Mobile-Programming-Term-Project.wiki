@@ -23,5 +23,6 @@ __________________________________________
 # 2. Roles
 ![](https://github.com/HanseopShin/Mobile-Programming-Term-Project/blob/master/role.png)
 ____________________________________________
-# 3. Timeline
+# 3. Technology
 ____________________________________________
+# 4. Timeline
