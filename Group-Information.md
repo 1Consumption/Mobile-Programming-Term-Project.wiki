@@ -1,6 +1,6 @@
 # Team member
 -----------------------
-### kin Ha Yeon
+### kim Ha Yeon
 
     e-mail :  
 
