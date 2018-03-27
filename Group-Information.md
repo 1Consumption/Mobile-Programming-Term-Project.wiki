@@ -11,10 +11,10 @@
 
 ### Shin Han Seop
 
-    e-mail : 
+    e-mail : hanseop95@gmail.com
  
 
-    Student number:
+    Student number: 201433692
   
 
 
