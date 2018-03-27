@@ -2,7 +2,6 @@
 ## **1-1. Idea Motivation**
 
 # For alone!   # For health!   # For survival!
-
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmJyG8yjrmjBVOTjOVVNqJUSCG3DfYDtzgVRDde5UItuD-gd2Wng)
 __________________________________________
 
