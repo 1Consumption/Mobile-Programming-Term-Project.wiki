@@ -27,14 +27,14 @@ ____________________________________________
 
 
    * Recipe and ingredient list:
-     - Use the database to save the information
-     - If we have essential ingredients, then we can cook even if we don't have all the ingredients
+    - Use the database to save the information
+    - If we have essential ingredients, then we can cook even if we don't have all the ingredients
 
    * UI
-     -  Create our character
+    -  Create our character
    
    * Additional function
-     - Set a timer for recipe
+    - Set a timer for recipe
 ____________________________________________
 # 4. Timeline
 ----------------------------------
