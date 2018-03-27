@@ -5,13 +5,11 @@
 __________________________________________
 
 ## **1-2. Key feature**
-#### 1) 나의 냉장고(재료 체크,검색)
+#### 1)      Ingredient check list (Checking & searching)
 
-#### 2) 레시피 데이터베이스 구축
+#### 2)      Build a recipe database
 
-#### 3) 레시피 기능
-
-#### 4) 유용한 기능들 - 타이머 외 다수
+#### 3)      Recipe function + additional system   ex) Timer….
 
 __________________________________________
 # **2. Roles**
