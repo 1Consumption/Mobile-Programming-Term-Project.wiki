@@ -38,5 +38,5 @@ ____________________________________________
      - Memo function
 ____________________________________________
 # 4. Timeline
-
+![](https://github.com/HanseopShin/Mobile-Programming-Term-Project/blob/master/timeline.jpg)
 ----------------------------------
