@@ -5,12 +5,17 @@
 __________________________________________
 
 ## 1-2. Key feature
- *  Ingredient check list (Checking & searching).
+
+ 
+*   Ingredient check list (Checking & searching).
+
 
 *   Build a recipe database. 
 
+
 *   Recipe function + additional system   
-  ex) Timer.
+   ex) Timer.
+###
 __________________________________________
 # 2. Roles
 ![](https://github.com/HanseopShin/Mobile-Programming-Term-Project/blob/master/role.png)
